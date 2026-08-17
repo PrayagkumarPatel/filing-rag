@@ -1,0 +1,16 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# data
+data/raw/*
+!data/raw/.gitkeep
+chroma_db/
+
+# os
+.DS_Store

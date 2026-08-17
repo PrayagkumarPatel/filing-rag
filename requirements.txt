@@ -1,0 +1,9 @@
+groq
+chromadb
+sentence-transformers
+beautifulsoup4
+lxml
+yfinance
+python-dotenv
+streamlit
+pandas
